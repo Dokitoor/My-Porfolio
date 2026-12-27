@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#182b40" />
+  <meta name="description" content="Oluseyi Ogundipe works across strategic communications, development initiatives and programme management." />
+  <title>Oluseyi Ogundipe | Communications, Development & Programme Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#182b40;--ink:#202b35;--muted:#68737b;--paper:#f3f0e9;--white:#fff;--ochre:#d9a66b;--sage:#748477;--line:#dedbd3;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{font-size:.72rem;letter-spacing:.17em;text-transform:uppercase;font-weight:700;color:var(--sage)}
+    header{height:82px;display:flex;align-items:center;border-bottom:1px solid rgba(24,43,64,.12)}.nav{display:flex;align-items:center;justify-content:space-between}.brand{font-weight:700;font-size:1.2rem;letter-spacing:-.06em;color:var(--navy)}.brand span{color:var(--ochre)}.navlinks{display:flex;gap:32px;align-items:center;font-size:.88rem;color:#49545d}.navlinks a:hover{color:var(--sage)}.navlinks .nav-cta{background:var(--navy);color:white;padding:11px 18px;border-radius:2px}.menu{display:none;background:none;border:0;color:var(--navy);font-size:1.5rem}
+    .hero{padding:100px 0 94px;background:var(--paper);position:relative;overflow:hidden}.hero:after{content:'OO.';position:absolute;right:-18px;bottom:-115px;font:700 clamp(14rem,32vw,29rem)/1 var(--serif);color:rgba(24,43,64,.035);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:70px;align-items:center;position:relative;z-index:1}.hero h1{font:600 clamp(3.1rem,6.6vw,6.1rem)/1.06 var(--serif);letter-spacing:-.045em;color:var(--navy);margin:20px 0 24px;max-width:760px}.hero h1 em{font-weight:500;color:var(--sage)}.hero-copy{font-size:1.08rem;max-width:630px;color:#58636b}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 21px;border:1px solid var(--navy);font-size:.85rem;font-weight:700;transition:.2s}.btn.primary{background:var(--navy);color:white}.btn:hover{transform:translateY(-2px)}.btn.secondary{color:var(--navy)}.portrait{aspect-ratio:4/5;background:#e2ded4;display:flex;align-items:center;justify-content:center;position:relative;max-width:330px;margin-left:auto;overflow:hidden}.portrait:before{content:'';position:absolute;inset:16px;border:1px solid rgba(24,43,64,.22)}.portrait-inner{text-align:center;padding:30px;color:#6c756e;z-index:1}.portrait-mark{width:92px;height:92px;border:1px solid #a9afa6;border-radius:50%;display:grid;place-items:center;margin:0 auto 18px;font:500 2rem var(--serif);color:var(--navy)}.portrait small{display:block;letter-spacing:.12em;text-transform:uppercase;font-size:.65rem}
+    section{padding:94px 0}.section-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:44px}.section-head h2{font:600 clamp(2.2rem,4vw,3.5rem)/1.1 var(--serif);letter-spacing:-.035em;color:var(--navy);margin:10px 0 0}.section-head p{max-width:440px;color:var(--muted);margin:0}.intro{background:#fff}.intro-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:90px}.intro-aside{font:500 1.4rem/1.4 var(--serif);color:var(--sage);max-width:260px}.intro-copy{font-size:1.1rem;color:#58636b;max-width:720px}.intro-copy strong{color:var(--navy)}
+    .expertise{background:var(--navy);color:white}.expertise .eyebrow{color:var(--ochre)}.expertise .section-head h2{color:white}.expertise .section-head p{color:#c1c9cf}.expertise-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.2)}.expertise-card{padding:30px 30px 18px 0;border-right:1px solid rgba(255,255,255,.2);margin-right:30px}.expertise-card:last-child{border:0;margin:0}.number{font-size:.72rem;color:var(--ochre);letter-spacing:.12em}.expertise-card h3{font:600 1.7rem var(--serif);margin:26px 0 12px}.expertise-card p{color:#c1c9cf;font-size:.94rem;margin:0}.tagline{display:inline-block;margin-top:24px;color:#e7c69f;font-size:.75rem;letter-spacing:.06em}
+    .work{background:var(--paper)}.projects{display:grid;grid-template-columns:1fr 1fr;gap:22px}.project{background:#fff;min-height:350px;display:flex;flex-direction:column;justify-content:space-between;padding:30px;position:relative;overflow:hidden}.project:nth-child(2){background:#e5e8e1}.project:nth-child(3){background:#e9e2d8}.project:nth-child(4){background:#dfe5e8}.project-top{display:flex;justify-content:space-between;gap:20px}.project-type{font-size:.7rem;letter-spacing:.13em;text-transform:uppercase;color:#65716e;font-weight:700}.project-index{font:500 1.1rem var(--serif);color:#89928b}.project h3{font:600 clamp(1.7rem,3vw,2.5rem)/1.12 var(--serif);color:var(--navy);max-width:440px;margin:65px 0 12px;letter-spacing:-.025em}.project p{color:#606b70;max-width:480px;margin:0;font-size:.92rem}.project-foot{display:flex;justify-content:space-between;align-items:center;margin-top:32px;padding-top:18px;border-top:1px solid rgba(24,43,64,.16);font-size:.8rem;color:#46545c}.arrow{font-size:1.3rem;color:var(--navy)}.work-note{font-size:.82rem;color:var(--muted);margin-top:24px}
+    .experience{background:#fff}.timeline{border-top:1px solid var(--line)}.role{display:grid;grid-template-columns:.7fr 1.3fr;gap:70px;padding:28px 0;border-bottom:1px solid var(--line)}.role-meta{color:var(--muted);font-size:.84rem}.role h3{font:600 1.5rem var(--serif);color:var(--navy);margin:0 0 5px}.role .org{font-size:.88rem;color:var(--sage);font-weight:700}.role p{color:#68737b;margin:12px 0 0;max-width:700px;font-size:.93rem}.impact{background:#e8e4da}.impact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}.impact-item{border-top:2px solid var(--sage);padding-top:18px}.impact-item strong{display:block;font:600 2rem var(--serif);color:var(--navy);margin-bottom:8px}.impact-item p{font-size:.9rem;color:#626d72;margin:0}
+    .contact{background:var(--navy);color:white;padding:90px 0}.contact .eyebrow{color:var(--ochre)}.contact h2{font:600 clamp(2.7rem,5vw,4.7rem)/1.1 var(--serif);letter-spacing:-.04em;max-width:760px;margin:18px 0}.contact p{color:#c1c9cf;max-width:540px}.contact-links{display:flex;gap:26px;flex-wrap:wrap;margin-top:30px}.contact-links a{border-bottom:1px solid var(--ochre);padding-bottom:5px;color:white}.contact .btn{background:var(--ochre);border-color:var(--ochre);color:var(--navy);margin-top:22px}footer{background:#122234;color:#aeb8bf;padding:22px 0;font-size:.75rem}.footer-inner{display:flex;justify-content:space-between;gap:20px}.footer-brand{color:white;font-weight:700}
+    @media(max-width:800px){.hero{padding:70px 0}.hero-grid{grid-template-columns:1fr;gap:42px}.portrait{margin:0;max-width:280px}.intro-grid{grid-template-columns:1fr;gap:24px}.expertise-grid{grid-template-columns:1fr}.expertise-card{border-right:0;border-bottom:1px solid rgba(255,255,255,.2);margin:0;padding:26px 0}.expertise-card h3{margin:14px 0 8px}.section-head{display:block}.section-head p{margin-top:18px}.role{grid-template-columns:1fr;gap:10px}.impact-grid{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:81px;left:0;right:0;background:var(--paper);padding:24px;width:100%;z-index:5;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.projects{grid-template-columns:1fr}}
+    @media(max-width:480px){.wrap{width:min(var(--max),calc(100% - 34px))}.hero h1{font-size:3.15rem}.actions{flex-direction:column;align-items:stretch}.btn{width:100%}section{padding:70px 0}.project{padding:24px;min-height:330px}.footer-inner{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Oluseyi Ogundipe home">OO<span>.</span></a>
+      <button class="menu" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleMenu()">☰</button>
+      <nav class="navlinks" id="navlinks">
+        <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#work">Selected work</a><a href="#experience">Experience</a><a class="nav-cta" href="#contact">Let's connect ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Communications · Development · Programme Management</div>
+          <h1>Turning ideas into <em>meaningful impact.</em></h1>
+          <p class="hero-copy">I'm Oluseyi Ogundipe. I work at the intersection of strategic communications, development initiatives and programme delivery, helping organisations turn ideas into action and communicate the value of their work.</p>
+          <div class="actions"><a class="btn primary" href="#work">Explore my work&nbsp; ↗</a><a class="btn secondary" href="#contact">Get in touch</a></div>
+        </div>
+        <div class="portrait" aria-label="Temporary portrait placeholder"><div class="portrait-inner"><div class="portrait-mark">OO</div><small>Professional portrait</small><small>To be added</small></div></div>
+      </div>
+    </section>
+    <section class="intro" id="about">
+      <div class="wrap intro-grid">
+        <div><div class="eyebrow">A little about my work</div><div class="intro-aside">Good ideas need clear communication and thoughtful execution.</div></div>
+        <div class="intro-copy"><p>I bring together communication, programme coordination and development work to help teams move from plans to delivery. My experience spans youth development, civic participation, policy advocacy, digital campaigns and inclusive programming.</p><p>At <strong>NGYouthSDGs</strong>, I contribute to communications and programme activities that make complex development issues easier to understand, bring young people into policy conversations and showcase the work being done. I also support initiatives through proposal development, reporting, stakeholder engagement and project coordination.</p></div>
+      </div>
+    </section>
+    <section class="expertise" id="expertise">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">What I bring</div><h2>Three connected areas<br>of practice.</h2></div><p>My work sits across the message, the mission and the mechanics of delivery. Each area strengthens the others.</p></div>
+        <div class="expertise-grid">
+          <article class="expertise-card"><div class="number">01 / COMMUNICATIONS</div><h3>Make the work matter.</h3><p>Strategic communications, storytelling, content development, digital campaigns, advocacy materials, publications and reporting that help people understand and connect with an organisation's work.</p><span class="tagline">Strategy · Content · Storytelling</span></article>
+          <article class="expertise-card"><div class="number">02 / DEVELOPMENT</div><h3>Build support for good work.</h3><p>Proposal and concept note development, partner and donor communications, research, resource mobilisation support and the documentation that helps development initiatives grow.</p><span class="tagline">Proposals · Partnerships · Research</span></article>
+          <article class="expertise-card"><div class="number">03 / PROGRAMME MANAGEMENT</div><h3>Move ideas into action.</h3><p>Programme planning, project coordination, implementation support, budget and resource management, stakeholder engagement and progress reporting.</p><span class="tagline">Planning · Delivery · Coordination</span></article>
+        </div>
+      </div>
+    </section>
+    <section class="work" id="work">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Selected work</div><h2>Ideas, people<br>and progress.</h2></div><p>A selection of initiatives I've contributed to across youth development, policy engagement, communications and programme delivery.</p></div>
+        <div class="projects">
+          <article class="project"><div class="project-top"><span class="project-type">Policy engagement · Research</span><span class="project-index">01</span></div><div><h3>Youth Voice Naija</h3><p>Supporting youth-centred policy engagement and research that helps bring young Nigerians' experiences and perspectives into development conversations.</p></div><div class="project-foot"><span>NGYouthSDGs</span><span class="arrow">↗</span></div></article>
+          <article class="project"><div class="project-top"><span class="project-type">Youth development · Programme delivery</span><span class="project-index">02</span></div><div><h3>Young Advocates for Leadership</h3><p>Contributing to programme coordination, learning activities and cohort processes, including screening more than 2,700 applications for the 2026 cohort.</p></div><div class="project-foot"><span>NGYouthSDGs</span><span class="arrow">↗</span></div></article>
+          <article class="project"><div class="project-top"><span class="project-type">Digital campaign · Clean energy</span><span class="project-index">03</span></div><div><h3>Solar Power Nigeria</h3><p>Communications support for a digital campaign making solar energy and energy access more visible and relevant to young Nigerians.</p></div><div class="project-foot"><span>NGYouthSDGs · GIFSEP</span><span class="arrow">↗</span></div></article>
+          <article class="project"><div class="project-top"><span class="project-type">Programme management · Inclusion</span><span class="project-index">04</span></div><div><h3>YieldUp Development Initiative</h3><p>Programme leadership and coordination across youth-focused and disability-inclusive initiatives, including planning, partnerships and implementation.</p></div><div class="project-foot"><span>YieldUp Development Initiative</span><span class="arrow">↗</span></div></article>
+        </div>
+        <p class="work-note">Project pages with detailed roles, deliverables, visuals and verified outcomes can be added as we gather the supporting materials.</p>
+      </div>
+    </section>
+    <section class="experience" id="experience">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Experience</div><h2>Where I've<br>done the work.</h2></div><p>My experience combines communications and design with programme delivery and development practice.</p></div>
+        <div class="timeline">
+          <article class="role"><div class="role-meta">June 2024 – Present<br>Remote</div><div><h3>Information Designer</h3><div class="org">NGYouthSDGs</div><p>Contribute to strategic communications, digital content, campaign materials, reports and publications, while supporting programme activities, policy engagement, stakeholder communications and organisational reporting.</p></div></article>
+          <article class="role"><div class="role-meta">Programme leadership</div><div><h3>Programme Lead / Manager</h3><div class="org">YieldUp Development Initiative</div><p>Support programme planning and implementation, coordination, resource management, proposal development and stakeholder engagement for youth-focused and disability-inclusive initiatives.</p></div></article>
+          <article class="role"><div class="role-meta">Product and digital design</div><div><h3>Design Lead / UI Designer</h3><div class="org">DoktoAI</div><p>Contribute to product design and user interface development, translating product needs into clear and usable digital experiences.</p></div></article>
+          <article class="role"><div class="role-meta">Entrepreneurship</div><div><h3>Co-founder / Product Designer</h3><div class="org">PetPadi</div><p>Contribute to product direction and design for a digital platform focused on pet care.</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="impact">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Selected contributions</div><h2>Work with people<br>at its centre.</h2></div><p>A few concrete examples of the scale and range of work I've supported.</p></div>
+        <div class="impact-grid">
+          <div class="impact-item"><strong>2,700+</strong><p>Applications screened as part of the 2026 Young Advocates for Leadership cohort process.</p></div>
+          <div class="impact-item"><strong>30</strong><p>Applications received for the OJay Ajaifia Foundation Short Story Challenge coordinated through YieldUp.</p></div>
+          <div class="impact-item"><strong>Multi-disciplinary</strong><p>Experience across communications, youth development, policy engagement, digital product design and programme delivery.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="wrap"><div class="eyebrow">Start a conversation</div><h2>Have a project, an idea or an opportunity in mind?</h2><p>I'm interested in work that brings together thoughtful communication, inclusive development and purposeful programme delivery.</p><div class="contact-links"><a href="https://www.linkedin.com/in/dokitoor-oluseyi/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a><a href="#top">Back to top ↑</a></div><p style="font-size:.78rem;margin-top:34px">Email contact details will be added here.</p></div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span class="footer-brand">OO. / Oluseyi Ogundipe</span><span>Communications · Development · Programme Management</span><span>© <span id="year"></span> Oluseyi Ogundipe</span></div></footer>
+  <script>
+    function toggleMenu(){const nav=document.getElementById('navlinks');const btn=document.querySelector('.menu');const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');}
+    document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>{document.getElementById('navlinks').classList.remove('open');document.querySelector('.menu').setAttribute('aria-expanded','false')}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
