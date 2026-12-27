@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#E4DED3" />
+  <meta name="description" content="Oluseyi Ogundipe works across strategic communications, development initiatives and programme management." />
+  <title>Oluseyi Ogundipe | Communications, Development &amp; Programme Management</title>
+  <script>
+    try {
+      if (
+        !window.matchMedia('(prefers-reduced-motion: reduce)').matches &&
+        'IntersectionObserver' in window &&
+        'animate' in Element.prototype
+      ) {
+        document.documentElement.classList.add('anim');
+      }
+    } catch (e) {}
+  </script>
+  <style>
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 100 900;
+      font-display: swap;
+      src: url('https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2') format('woff2');
+    }
+    @font-face {
+      font-family: 'Signature';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url('https://fonts.gstatic.com/s/mrssaintdelafield/v14/v6-IGZDIOVXH9xtmTZfRagunqBw5WC62QKknLw.woff2') format('woff2');
+    }
+
+    :root {
+      --paper: #E4DED3;
+      --paper-light: #EDE8DF;
+      --stone: #C9C3B8;
+      --ink: #1B1815;
+      --body: #5E574F;
+      --oxblood: #8A0B12;
+      --oxblood-deep: #6E070D;
+      --line: rgba(27, 24, 21, 0.14);
+      --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --sig: 'Signature', cursive;
+      --max: 1160px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    ::selection { background: var(--oxblood); color: #F4EEE6; }
+    html { scroll-behavior: smooth; background: var(--paper); }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--body);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.55;
+      font-feature-settings: 'cv11', 'ss01';
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 48px));
+      margin: auto;
+    }
+
+    .eyebrow {
+      font-size: 11.5px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 500;
+      color: var(--oxblood);
+    }
+
+    /* Header */
+    header {
+      height: 82px;
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-weight: 500;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .brand span { color: var(--oxblood); }
+
+    .navlinks {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+      font-size: 13.5px;
+      font-weight: 450;
+      color: var(--body);
+    }
+
+    .navlinks a:hover { color: var(--oxblood); }
+
+    .navlinks .nav-cta {
+      background: var(--oxblood);
+      color: #FBF5EE;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-weight: 500;
+      transition: background-color 0.25s ease;
+    }
+
+    .navlinks .nav-cta:hover {
+      background: var(--oxblood-deep);
+      color: #FBF5EE;
+    }
+
+    .menu {
+      display: none;
+      background: none;
+      border: 0;
+      color: var(--ink);
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 90px 0 88px;
+      background: var(--paper);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.6rem, 5.2vw, 4.4rem);
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.028em;
+      color: var(--ink);
+      margin: 18px 0 24px;
+      max-width: 720px;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--oxblood);
+    }
+
+    .mask-line {
+      display: block;
+      overflow: hidden;
+      padding-bottom: 0.08em;
+      margin-bottom: -0.08em;
+    }
+
+    .mask-inner { display: block; }
+
+    .hero-copy {
+      font-size: clamp(15px, 1.1vw, 17px);
+      line-height: 1.55;
+      max-width: 600px;
+      color: var(--body);
+      margin: 0;
+    }
+
+    .actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 43px;
+      padding: 0 26px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 500;
+      letter-spacing: -0.005em;
+      cursor: pointer;
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+    }
+
+    .btn.primary {
+      background: var(--oxblood);
+      color: #FBF5EE;
+      border: 1px solid var(--oxblood);
+    }
+
+    .btn.primary:hover {
+      background: var(--oxblood-deep);
+      border-color: var(--oxblood-deep);
+    }
+
+    .btn.secondary {
+      background: transparent;
+      color: #3A342E;
+      border: 1px solid rgba(27, 24, 21, 0.42);
+    }
+
+    .btn.secondary:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .btn:focus-visible,
+    .project:focus-visible,
+    .navlinks a:focus-visible {
+      outline: 2px solid var(--oxblood);
+      outline-offset: 3px;
+    }
+
+    .portrait {
+      aspect-ratio: 4 / 5;
+      background: var(--stone);
+      border-radius: 4px;
+      max-width: 340px;
+      width: 100%;
+      margin-left: auto;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      box-shadow: 0 18px 40px rgba(27, 24, 21, 0.1);
+    }
+
+    .portrait img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    /* Sections */
+    section { padding: 88px 0; }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 40px;
+      align-items: end;
+      margin-bottom: 44px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2rem, 3.4vw, 3rem);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -0.024em;
+      color: var(--ink);
+      margin: 10px 0 0;
+    }
+
+    .section-head p {
+      max-width: 440px;
+      color: var(--body);
+      margin: 0;
+    }
+
+    /* Intro */
+    .intro {
+      background: var(--paper-light);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 0.72fr 1.28fr;
+      gap: 80px;
+    }
+
+    .intro-aside {
+      font-size: clamp(20px, 1.62vw, 26px);
+      font-weight: 500;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+      color: var(--oxblood);
+      max-width: 300px;
+      margin-top: 14px;
+    }
+
+    .intro-copy {
+      font-size: clamp(15px, 1.08vw, 17px);
+      color: var(--body);
+      max-width: 680px;
+    }
+
+    .intro-copy p { margin: 0; }
+    .intro-copy p + p { margin-top: 22px; }
+    .intro-copy strong { color: var(--ink); font-weight: 500; }
+
+    /* Expertise */
+    .expertise {
+      background: var(--ink);
+      color: #F4EEE6;
+    }
+
+    .expertise .eyebrow { color: #D9A69E; }
+    .expertise .section-head h2 { color: #F4EEE6; }
+    .expertise .section-head p { color: #C9C3B8; }
+
+    .expertise-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid rgba(244, 238, 230, 0.18);
+    }
+
+    .expertise-card {
+      padding: 32px 30px 18px 0;
+      border-right: 1px solid rgba(244, 238, 230, 0.18);
+      margin-right: 30px;
+    }
+
+    .expertise-card:last-child { border: 0; margin: 0; }
+
+    .number {
+      font-size: 11.5px;
+      color: #D9A69E;
+      letter-spacing: 0.1em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .expertise-card h3 {
+      font-size: 22px;
+      font-weight: 500;
+      letter-spacing: -0.018em;
+      margin: 24px 0 12px;
+      color: #F4EEE6;
+    }
+
+    .expertise-card p {
+      color: #C9C3B8;
+      font-size: 14.5px;
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    .tagline {
+      display: inline-block;
+      margin-top: 24px;
+      color: #E4DED3;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+    }
+
+    /* Selected Work */
+    .work { background: var(--paper); }
+
+    .projects {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .project {
+      background: var(--paper-light);
+      min-height: 330px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      cursor: pointer;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .project:nth-child(2) { background: #DED8CC; }
+    .project:nth-child(3) { background: #E9E3D8; }
+    .project:nth-child(4) { background: #D7D1C5; }
+
+    .project:hover {
+      transform: translateY(-3px);
+      border-color: var(--oxblood);
+      box-shadow: 0 12px 28px rgba(27, 24, 21, 0.08);
+    }
+
+    .project-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .project-type {
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--body);
+      font-weight: 500;
+    }
+
+    .project-index {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--oxblood);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .project h3 {
+      font-size: clamp(1.5rem, 2.4vw, 2.05rem);
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      max-width: 440px;
+      margin: 56px 0 12px;
+    }
+
+    .project p {
+      color: var(--body);
+      max-width: 480px;
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.5;
+    }
+
+    .project-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 12.5px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .project-pill {
+      background: #FBF8F3;
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1;
+      padding: 8px 13px;
+      border-radius: 999px;
+      box-shadow: 0 1px 2px rgba(27, 24, 21, 0.12);
+    }
+
+    .work-note {
+      font-size: 13px;
+      color: var(--body);
+      margin-top: 22px;
+    }
+
+    /* Experience */
+    .experience {
+      background: var(--paper-light);
+      border-top: 1px solid var(--line);
+    }
+
+    .timeline { border-top: 1px solid var(--line); }
+
+    .role {
+      display: grid;
+      grid-template-columns: 0.7fr 1.3fr;
+      gap: 70px;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .role-meta {
+      color: var(--body);
+      font-size: 13px;
+    }
+
+    .role h3 {
+      font-size: 20px;
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      margin: 0 0 4px;
+    }
+
+    .role .org {
+      font-size: 13.5px;
+      color: var(--oxblood);
+      font-weight: 500;
+    }
+
+    .role p {
+      color: var(--body);
+      margin: 10px 0 0;
+      max-width: 700px;
+      font-size: 14.5px;
+    }
+
+    /* Impact */
+    .impact {
+      background: var(--stone);
+      border-top: 1px solid var(--line);
+    }
+
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 34px;
+    }
+
+    .impact-item {
+      border-top: 2px solid var(--oxblood);
+      padding-top: 18px;
+    }
+
+    .impact-item strong {
+      display: block;
+      font-size: 28px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .impact-item p {
+      font-size: 14px;
+      color: #3A342E;
+      margin: 0;
+    }
+
+    /* Contact / Sign-off */
+    .contact {
+      background: var(--paper);
+      padding: 96px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .contact h2 {
+      font-size: clamp(2.1rem, 4vw, 3.4rem);
+      font-weight: 500;
+      line-height: 1.1;
+      letter-spacing: -0.026em;
+      max-width: 720px;
+      margin: 14px 0 18px;
+      color: var(--ink);
+    }
+
+    .contact p {
+      color: var(--body);
+      max-width: 540px;
+      margin: 0;
+      font-size: 16px;
+    }
+
+    .signature {
+      margin-top: 34px;
+      margin-left: -4px;
+      height: 0.9em;
+      font-family: var(--sig);
+      font-size: clamp(52px, 4.1vw, 70px);
+      font-weight: 400;
+      line-height: 1;
+      color: var(--ink);
+      user-select: none;
+    }
+
+    .contact-name {
+      margin-top: 24px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--ink);
+    }
+
+    .contact-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    footer {
+      background: var(--ink);
+      color: #C9C3B8;
+      padding: 22px 0;
+      font-size: 12.5px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .footer-brand { color: #F4EEE6; font-weight: 500; }
+
+    /* Project detail modal */
+    .project-modal {
+      width: min(560px, calc(100vw - 32px));
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: var(--paper);
+      color: var(--ink);
+      box-shadow: 0 24px 60px rgba(27, 24, 21, 0.25);
+    }
+
+    .project-modal::backdrop {
+      background: rgba(27, 24, 21, 0.48);
+      backdrop-filter: blur(3px);
+    }
+
+    .modal-inner { padding: 28px; }
+
+    .modal-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .modal-meta {
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--oxblood);
+    }
+
+    .modal-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid rgba(27, 24, 21, 0.24);
+      background: transparent;
+      color: var(--ink);
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    .modal-close:hover {
+      border-color: var(--ink);
+      background: rgba(27, 24, 21, 0.05);
+    }
+
+    .modal-title {
+      margin: 14px 0 6px;
+      font-size: 26px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--ink);
+    }
+
+    .modal-org {
+      margin: 0 0 18px;
+      font-size: 13.5px;
+      color: var(--body);
+    }
+
+    .modal-desc {
+      margin: 0 0 18px;
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--ink);
+    }
+
+    .modal-list {
+      margin: 0 0 24px;
+      padding-left: 18px;
+      color: var(--body);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .modal-list li + li { margin-top: 6px; }
+
+    /* Initial hidden states only when motion gate passes */
+    html.anim [data-reveal] { opacity: 0; }
+    html.anim .mask-inner { transform: translateY(105%); }
+    html.anim .signature { clip-path: inset(0 100% 0 0); }
+
+    @media (max-width: 820px) {
+      .hero { padding: 64px 0; }
+      .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+      .portrait { margin: 0; max-width: 300px; }
+      .intro-grid { grid-template-columns: 1fr; gap: 24px; }
+      .expertise-grid { grid-template-columns: 1fr; }
+      .expertise-card {
+        border-right: 0;
+        border-bottom: 1px solid rgba(244, 238, 230, 0.18);
+        margin: 0;
+        padding: 26px 0;
+      }
+      .expertise-card h3 { margin: 14px 0 8px; }
+      .section-head { display: block; }
+      .section-head p { margin-top: 16px; }
+      .role { grid-template-columns: 1fr; gap: 10px; }
+      .impact-grid { grid-template-columns: 1fr; }
+      .projects { grid-template-columns: 1fr; }
+      .navlinks {
+        display: none;
+        position: absolute;
+        top: 81px;
+        left: 0;
+        right: 0;
+        background: var(--paper);
+        padding: 24px;
+        width: 100%;
+        z-index: 10;
+        flex-direction: column;
+        align-items: flex-start;
+        border-bottom: 1px solid var(--line);
+      }
+      .navlinks.open { display: flex; }
+      .menu { display: block; }
+      .footer-inner { flex-direction: column; }
+    }
+
+    @media (max-width: 480px) {
+      .wrap { width: min(var(--max), calc(100% - 34px)); }
+      .actions { flex-direction: column; align-items: stretch; }
+      .btn { width: 100%; }
+      section { padding: 64px 0; }
+      .project { padding: 24px; min-height: 300px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Oluseyi Ogundipe home" data-reveal="load" data-delay="0">OO<span>.</span></a>
+      <button class="menu" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleMenu()">☰</button>
+      <nav class="navlinks" id="navlinks">
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#work">Selected work</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-cta" href="#contact">Let's connect ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow" data-reveal="load" data-delay="0">Communications · Development · Programme Management</div>
+          <h1 aria-label="Turning ideas into meaningful impact.">
+            <span class="mask-line" aria-hidden="true"><span class="mask-inner" data-mask="1">Turning ideas into</span></span>
+            <span class="mask-line" aria-hidden="true"><span class="mask-inner" data-mask="2"><em>meaningful impact.</em></span></span>
+          </h1>
+          <p class="hero-copy" data-reveal="load" data-delay="360">I'm Oluseyi Ogundipe. I work at the intersection of strategic communications, development initiatives and programme delivery, helping organisations turn ideas into action and communicate the value of their work.</p>
+          <div class="actions" data-reveal="load" data-delay="480">
+            <a class="btn primary" href="#work">Explore my work ↗</a>
+            <a class="btn secondary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="portrait" data-reveal="load" data-delay="420">
+          <img src="portrait.jpg" alt="Portrait of Oluseyi Ogundipe" />
+        </div>
+      </div>
+    </section>
+
+    <section class="intro" id="about">
+      <div class="wrap intro-grid">
+        <div>
+          <div class="eyebrow" data-reveal="view" data-delay="0">A little about my work</div>
+          <div class="intro-aside" data-reveal="view" data-delay="80">Good ideas need clear communication and thoughtful execution.</div>
+        </div>
+        <div class="intro-copy" data-reveal="view" data-delay="140">
+          <p>I bring together communication, programme coordination and development work to help teams move from plans to delivery. My experience spans youth development, civic participation, policy advocacy, digital campaigns and inclusive programming.</p>
+          <p>At <strong>NGYouthSDGs</strong>, I contribute to communications and programme activities that make complex development issues easier to understand, bring young people into policy conversations and showcase the work being done. I also support initiatives through proposal development, reporting, stakeholder engagement and project coordination.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="expertise" id="expertise">
+      <div class="wrap">
+        <div class="section-head" data-reveal="view" data-delay="0">
+          <div>
+            <div class="eyebrow">What I bring</div>
+            <h2>Three connected areas<br>of practice.</h2>
+          </div>
+          <p>My work sits across the message, the mission and the mechanics of delivery. Each area strengthens the others.</p>
+        </div>
+        <div class="expertise-grid">
+          <article class="expertise-card" data-reveal="view" data-delay="0">
+            <div class="number">01 / COMMUNICATIONS</div>
+            <h3>Make the work matter.</h3>
+            <p>Strategic communications, storytelling, content development, digital campaigns, advocacy materials, publications and reporting that help people understand and connect with an organisation's work.</p>
+            <span class="tagline">Strategy · Content · Storytelling</span>
+          </article>
+          <article class="expertise-card" data-reveal="view" data-delay="110">
+            <div class="number">02 / DEVELOPMENT</div>
+            <h3>Build support for good work.</h3>
+            <p>Proposal and concept note development, partner and donor communications, research, resource mobilisation support and the documentation that helps development initiatives grow.</p>
+            <span class="tagline">Proposals · Partnerships · Research</span>
+          </article>
+          <article class="expertise-card" data-reveal="view" data-delay="220">
+            <div class="number">03 / PROGRAMME MANAGEMENT</div>
+            <h3>Move ideas into action.</h3>
+            <p>Programme planning, project coordination, implementation support, budget and resource management, stakeholder engagement and progress reporting.</p>
+            <span class="tagline">Planning · Delivery · Coordination</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="wrap">
+        <div class="section-head" data-reveal="view" data-delay="0">
+          <div>
+            <div class="eyebrow">Selected work</div>
+            <h2>Ideas, people<br>and progress.</h2>
+          </div>
+          <p>A selection of initiatives I've contributed to across youth development, policy engagement, communications and programme delivery.</p>
+        </div>
+        <div class="projects">
+          <article class="project" data-project="0" tabindex="0" role="button" aria-label="Read details about Youth Voice Naija" data-reveal="view" data-delay="0">
+            <div class="project-top">
+              <span class="project-type">Policy engagement · Research</span>
+              <span class="project-index">01</span>
+            </div>
+            <div>
+              <h3>Youth Voice Naija</h3>
+              <p>Supporting youth-centred policy engagement and research that helps bring young Nigerians' experiences and perspectives into development conversations.</p>
+            </div>
+            <div class="project-foot">
+              <span>NGYouthSDGs</span>
+              <span class="project-pill">View details →</span>
+            </div>
+          </article>
+          <article class="project" data-project="1" tabindex="0" role="button" aria-label="Read details about Young Advocates for Leadership" data-reveal="view" data-delay="110">
+            <div class="project-top">
+              <span class="project-type">Youth development · Programme delivery</span>
+              <span class="project-index">02</span>
+            </div>
+            <div>
+              <h3>Young Advocates for Leadership</h3>
+              <p>Contributing to programme coordination, learning activities and cohort processes, including screening more than 2,700 applications for the 2026 cohort.</p>
+            </div>
+            <div class="project-foot">
+              <span>NGYouthSDGs</span>
+              <span class="project-pill">View details →</span>
+            </div>
+          </article>
+          <article class="project" data-project="2" tabindex="0" role="button" aria-label="Read details about Solar Power Nigeria" data-reveal="view" data-delay="220">
+            <div class="project-top">
+              <span class="project-type">Digital campaign · Clean energy</span>
+              <span class="project-index">03</span>
+            </div>
+            <div>
+              <h3>Solar Power Nigeria</h3>
+              <p>Communications support for a digital campaign making solar energy and energy access more visible and relevant to young Nigerians.</p>
+            </div>
+            <div class="project-foot">
+              <span>NGYouthSDGs · GIFSEP</span>
+              <span class="project-pill">View details →</span>
+            </div>
+          </article>
+          <article class="project" data-project="3" tabindex="0" role="button" aria-label="Read details about YieldUp Development Initiative" data-reveal="view" data-delay="330">
+            <div class="project-top">
+              <span class="project-type">Programme management · Inclusion</span>
+              <span class="project-index">04</span>
+            </div>
+            <div>
+              <h3>YieldUp Development Initiative</h3>
+              <p>Programme leadership and coordination across youth-focused and disability-inclusive initiatives, including planning, partnerships and implementation.</p>
+            </div>
+            <div class="project-foot">
+              <span>YieldUp Development Initiative</span>
+              <span class="project-pill">View details →</span>
+            </div>
+          </article>
+        </div>
+        <p class="work-note">Click any project card above to see what I did on the initiative.</p>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="wrap">
+        <div class="section-head" data-reveal="view" data-delay="0">
+          <div>
+            <div class="eyebrow">Experience</div>
+            <h2>Where I've<br>done the work.</h2>
+          </div>
+          <p>My experience combines communications and design with programme delivery and development practice.</p>
+        </div>
+        <div class="timeline">
+          <article class="role" data-reveal="view" data-delay="0">
+            <div class="role-meta">June 2024 – Present<br>Remote</div>
+            <div>
+              <h3>Information Designer</h3>
+              <div class="org">NGYouthSDGs</div>
+              <p>Contribute to strategic communications, digital content, campaign materials, reports and publications, while supporting programme activities, policy engagement, stakeholder communications and organisational reporting.</p>
+            </div>
+          </article>
+          <article class="role" data-reveal="view" data-delay="80">
+            <div class="role-meta">Programme leadership</div>
+            <div>
+              <h3>Programme Lead / Manager</h3>
+              <div class="org">YieldUp Development Initiative</div>
+              <p>Support programme planning and implementation, coordination, resource management, proposal development and stakeholder engagement for youth-focused and disability-inclusive initiatives.</p>
+            </div>
+          </article>
+          <article class="role" data-reveal="view" data-delay="160">
+            <div class="role-meta">Product and digital design</div>
+            <div>
+              <h3>Design Lead / UI Designer</h3>
+              <div class="org">DoktoAI</div>
+              <p>Contribute to product design and user interface development, translating product needs into clear and usable digital experiences.</p>
+            </div>
+          </article>
+          <article class="role" data-reveal="view" data-delay="240">
+            <div class="role-meta">Entrepreneurship</div>
+            <div>
+              <h3>Co-founder / Product Designer</h3>
+              <div class="org">PetPadi</div>
+              <p>Contribute to product direction and design for a digital platform focused on pet care.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="impact">
+      <div class="wrap">
+        <div class="section-head" data-reveal="view" data-delay="0">
+          <div>
+            <div class="eyebrow">Selected contributions</div>
+            <h2>Work with people<br>at its centre.</h2>
+          </div>
+          <p>A few concrete examples of the scale and range of work I've supported.</p>
+        </div>
+        <div class="impact-grid">
+          <div class="impact-item" data-reveal="view" data-delay="0">
+            <strong>2,700+</strong>
+            <p>Applications screened as part of the 2026 Young Advocates for Leadership cohort process.</p>
+          </div>
+          <div class="impact-item" data-reveal="view" data-delay="110">
+            <strong>30</strong>
+            <p>Applications received for the OJay Ajaifia Foundation Short Story Challenge coordinated through YieldUp.</p>
+          </div>
+          <div class="impact-item" data-reveal="view" data-delay="220">
+            <strong>Multi-disciplinary</strong>
+            <p>Experience across communications, youth development, policy engagement, digital product design and programme delivery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="eyebrow" data-reveal="view" data-delay="0">Start a conversation</div>
+        <h2 data-reveal="view" data-delay="60">Have a project, an idea or an opportunity in mind?</h2>
+        <p data-reveal="view" data-delay="120">I'm interested in work that brings together thoughtful communication, inclusive development and purposeful programme delivery.</p>
+        <div class="signature" aria-hidden="true" data-signature>Oluseyi</div>
+        <div class="contact-name" data-reveal="view" data-delay="260">
+          Oluseyi Ogundipe<br>
+          Communications, Development &amp; Programme Management
+        </div>
+        <div class="contact-links" data-reveal="view" data-delay="360">
+          <a class="btn primary" href="https://www.linkedin.com/in/dokitoor-oluseyi/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+          <a class="btn secondary" href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span class="footer-brand">OO. / Oluseyi Ogundipe</span>
+      <span>Communications · Development · Programme Management</span>
+      <span>© <span id="year"></span> Oluseyi Ogundipe</span>
+    </div>
+  </footer>
+
+  <dialog class="project-modal" id="projectModal" aria-labelledby="modalTitle">
+    <div class="modal-inner">
+      <div class="modal-top">
+        <span class="modal-meta" id="modalMeta">01 · Policy engagement</span>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">&times;</button>
+      </div>
+      <h2 class="modal-title" id="modalTitle">Project title</h2>
+      <p class="modal-org" id="modalOrg">Organisation</p>
+      <p class="modal-desc" id="modalDesc">Project summary</p>
+      <ul class="modal-list" id="modalList"></ul>
+      <button type="button" class="btn primary" id="modalDone">Back to portfolio</button>
+    </div>
+  </dialog>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('navlinks');
+      const btn = document.querySelector('.menu');
+      const open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+
+    document.querySelectorAll('#navlinks a').forEach((a) => {
+      a.addEventListener('click', () => {
+        document.getElementById('navlinks').classList.remove('open');
+        document.querySelector('.menu').setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    /* Text & scroll reveal animations (from the Noor template) */
+    const html = document.documentElement;
+    try {
+      if (html.classList.contains('anim')) {
+        const easeRise = 'cubic-bezier(.22,.8,.24,1)';
+        const easeMask = 'cubic-bezier(.2,.75,.15,1)';
+        const easeSig = 'cubic-bezier(.6,.1,.3,1)';
+
+        const playRise = (el, delay = 0) => {
+          el.style.opacity = '1';
+          el.animate(
+            [
+              { opacity: 0, transform: 'translateY(18px)', filter: 'blur(6px)' },
+              { opacity: 1, transform: 'translateY(0px)', filter: 'blur(0px)' }
+            ],
+            { duration: 1000, delay, easing: easeRise, fill: 'backwards' }
+          );
+        };
+
+        const playMask = (el, delay) => {
+          el.style.transform = 'translateY(0%)';
+          el.animate(
+            [{ transform: 'translateY(105%)' }, { transform: 'translateY(0%)' }],
+            { duration: 1100, delay, easing: easeMask, fill: 'backwards' }
+          );
+        };
+
+        const playSig = (el) => {
+          el.style.clipPath = 'inset(0 0% 0 0)';
+          el.animate(
+            [{ clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)' }],
+            { duration: 1400, delay: 180, easing: easeSig, fill: 'backwards' }
+          );
+        };
+
+        document.querySelectorAll('[data-reveal="load"]').forEach((el) => {
+          playRise(el, Number(el.dataset.delay || 0));
+        });
+
+        const m1 = document.querySelector('[data-mask="1"]');
+        const m2 = document.querySelector('[data-mask="2"]');
+        if (m1) playMask(m1, 120);
+        if (m2) playMask(m2, 230);
+
+        const viewObserver = new IntersectionObserver(
+          (entries, obs) => {
+            for (const entry of entries) {
+              if (!entry.isIntersecting) continue;
+              const el = entry.target;
+              obs.unobserve(el);
+              if (el.hasAttribute('data-signature')) {
+                playSig(el);
+              } else {
+                playRise(el, Number(el.dataset.delay || 0));
+              }
+            }
+          },
+          { rootMargin: '0px 0px -8% 0px', threshold: 0.01 }
+        );
+
+        document.querySelectorAll('[data-reveal="view"], [data-signature]').forEach((el) => {
+          viewObserver.observe(el);
+        });
+      }
+    } catch (err) {
+      html.classList.remove('anim');
+    }
+
+    /* Clickable project case-study modal */
+    (function initProjectModal() {
+      const projects = [
+        {
+          meta: '01 · Policy engagement & Research',
+          title: 'Youth Voice Naija',
+          org: 'NGYouthSDGs',
+          desc: 'Supporting youth-centred policy engagement and research that helps bring young Nigerians’ experiences and perspectives into development conversations.',
+          items: [
+            'Translated policy and research insights into clear, accessible communication materials.',
+            'Supported youth engagement activities connecting lived experiences to policy discussions.',
+            'Helped document findings and coordinate stakeholder-facing outputs.'
+          ]
+        },
+        {
+          meta: '02 · Youth development & Programme delivery',
+          title: 'Young Advocates for Leadership',
+          org: 'NGYouthSDGs',
+          desc: 'Contributing to programme coordination, learning activities and cohort processes for young leaders across Nigeria.',
+          items: [
+            'Screened more than 2,700 applications as part of the 2026 cohort selection process.',
+            'Supported learning session coordination and participant communications.',
+            'Tracked progress and contributed to programme reporting.'
+          ]
+        },
+        {
+          meta: '03 · Digital campaign & Clean energy',
+          title: 'Solar Power Nigeria',
+          org: 'NGYouthSDGs · GIFSEP',
+          desc: 'Communications support for a digital campaign making solar energy and energy access more visible and relevant to young Nigerians.',
+          items: [
+            'Created campaign visuals and digital storytelling tailored for youth audiences.',
+            'Simplified technical clean-energy concepts into shareable public content.',
+            'Supported coordination between campaign partners.'
+          ]
+        },
+        {
+          meta: '04 · Programme management & Inclusion',
+          title: 'YieldUp Development Initiative',
+          org: 'Programme Lead / Manager',
+          desc: 'Programme leadership and coordination across youth-focused and disability-inclusive initiatives.',
+          items: [
+            'Led programme planning, resource management and implementation support.',
+            'Contributed to proposal development and partner/stakeholder engagement.',
+            'Maintained inclusive delivery practices across project activities.'
+          ]
+        }
+      ];
+
+      const modal = document.getElementById('projectModal');
+      if (!modal) return;
+      const metaEl = document.getElementById('modalMeta');
+      const titleEl = document.getElementById('modalTitle');
+      const orgEl = document.getElementById('modalOrg');
+      const descEl = document.getElementById('modalDesc');
+      const listEl = document.getElementById('modalList');
+
+      const openProject = (idx) => {
+        const p = projects[idx];
+        if (!p) return;
+        metaEl.textContent = p.meta;
+        titleEl.textContent = p.title;
+        orgEl.textContent = p.org;
+        descEl.textContent = p.desc;
+        listEl.innerHTML = p.items.map((item) => `<li>${item}</li>`).join('');
+        if (typeof modal.showModal === 'function') modal.showModal();
+      };
+
+      document.querySelectorAll('.project[data-project]').forEach((card) => {
+        card.addEventListener('click', () => openProject(Number(card.dataset.project)));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openProject(Number(card.dataset.project));
+          }
+        });
+      });
+
+      document.getElementById('modalClose')?.addEventListener('click', () => modal.close());
+      document.getElementById('modalDone')?.addEventListener('click', () => modal.close());
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.close();
+      });
+    })();
+  </script>
+</body>
+</html>
