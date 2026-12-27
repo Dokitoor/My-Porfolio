@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#E4DED3" />
-  <meta name="description" content="Oluseyi Ogundipe works across strategic communications, development initiatives and programme management." />
-  <title>Oluseyi Ogundipe | Communications, Development &amp; Programme Management</title>
+  <meta name="description" content="Oluseyi Ogundipe — Digital campaigns, donor communications, and program delivery for youth and development organizations." />
+  <title>Oluseyi Ogundipe | Communications, Development &amp; Program Management</title>
   <script>
     try {
       if (
@@ -105,7 +105,7 @@
 
     .navlinks {
       display: flex;
-      gap: 30px;
+      gap: 28px;
       align-items: center;
       font-size: 13.5px;
       font-weight: 450;
@@ -139,7 +139,7 @@
 
     /* Hero */
     .hero {
-      padding: 90px 0 88px;
+      padding: 64px 0 0;
       background: var(--paper);
       position: relative;
       overflow: hidden;
@@ -147,23 +147,27 @@
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 64px;
-      align-items: center;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: end;
+    }
+
+    .hero-text {
+      padding-bottom: 76px;
     }
 
     .hero h1 {
-      font-size: clamp(2.6rem, 5.2vw, 4.4rem);
+      font-size: clamp(2.1rem, 3.8vw, 3.25rem);
       font-weight: 500;
-      line-height: 1.08;
-      letter-spacing: -0.028em;
+      line-height: 1.12;
+      letter-spacing: -0.026em;
       color: var(--ink);
-      margin: 18px 0 24px;
+      margin: 18px 0 22px;
       max-width: 720px;
     }
 
     .hero h1 em {
-      font-style: normal;
+      font-style: italic;
       color: var(--oxblood);
     }
 
@@ -177,7 +181,7 @@
     .mask-inner { display: block; }
 
     .hero-copy {
-      font-size: clamp(15px, 1.1vw, 17px);
+      font-size: clamp(15px, 1.08vw, 17px);
       line-height: 1.55;
       max-width: 600px;
       color: var(--body);
@@ -186,9 +190,9 @@
 
     .actions {
       display: flex;
-      gap: 14px;
+      gap: 12px;
       flex-wrap: wrap;
-      margin-top: 32px;
+      margin-top: 30px;
     }
 
     .btn {
@@ -196,7 +200,7 @@
       align-items: center;
       justify-content: center;
       height: 43px;
-      padding: 0 26px;
+      padding: 0 24px;
       border-radius: 999px;
       font-size: 13.5px;
       font-weight: 500;
@@ -235,38 +239,37 @@
     }
 
     .portrait {
-      aspect-ratio: 4 / 5;
-      background: var(--stone);
-      border-radius: 4px;
-      max-width: 340px;
+      background: transparent;
+      max-width: 420px;
       width: 100%;
       margin-left: auto;
+      align-self: end;
+      line-height: 0;
       overflow: hidden;
-      border: 1px solid var(--line);
-      box-shadow: 0 18px 40px rgba(27, 24, 21, 0.1);
     }
 
     .portrait img {
       width: 100%;
-      height: 100%;
+      height: auto;
+      max-height: 560px;
       object-fit: cover;
       object-position: center top;
       display: block;
     }
 
     /* Sections */
-    section { padding: 88px 0; }
+    section { padding: 84px 0; }
 
     .section-head {
       display: flex;
       justify-content: space-between;
       gap: 40px;
       align-items: end;
-      margin-bottom: 44px;
+      margin-bottom: 42px;
     }
 
     .section-head h2 {
-      font-size: clamp(2rem, 3.4vw, 3rem);
+      font-size: clamp(1.9rem, 3.3vw, 2.9rem);
       font-weight: 500;
       line-height: 1.12;
       letter-spacing: -0.024em;
@@ -290,7 +293,7 @@
     .intro-grid {
       display: grid;
       grid-template-columns: 0.72fr 1.28fr;
-      gap: 80px;
+      gap: 72px;
     }
 
     .intro-aside {
@@ -310,7 +313,7 @@
     }
 
     .intro-copy p { margin: 0; }
-    .intro-copy p + p { margin-top: 22px; }
+    .intro-copy p + p { margin-top: 20px; }
     .intro-copy strong { color: var(--ink); font-weight: 500; }
 
     /* Expertise */
@@ -348,7 +351,7 @@
       font-size: 22px;
       font-weight: 500;
       letter-spacing: -0.018em;
-      margin: 24px 0 12px;
+      margin: 22px 0 12px;
       color: #F4EEE6;
     }
 
@@ -361,10 +364,51 @@
 
     .tagline {
       display: inline-block;
-      margin-top: 24px;
+      margin-top: 22px;
       color: #E4DED3;
       font-size: 12px;
       letter-spacing: 0.04em;
+    }
+
+    /* Skills */
+    .skills {
+      background: var(--paper-light);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 48px;
+      border-top: 1px solid var(--line);
+      padding-top: 32px;
+    }
+
+    .skills-group h3 {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--oxblood);
+      margin: 0 0 18px;
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .chip {
+      display: inline-block;
+      padding: 9px 15px;
+      border-radius: 999px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      font-size: 13.5px;
+      font-weight: 450;
+      line-height: 1.2;
     }
 
     /* Selected Work */
@@ -378,20 +422,18 @@
 
     .project {
       background: var(--paper-light);
-      min-height: 330px;
+      min-height: 310px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      padding: 30px;
+      padding: 28px;
       border: 1px solid var(--line);
       border-radius: 4px;
       cursor: pointer;
       transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
     }
 
-    .project:nth-child(2) { background: #DED8CC; }
-    .project:nth-child(3) { background: #E9E3D8; }
-    .project:nth-child(4) { background: #D7D1C5; }
+    .project:nth-child(even) { background: #DED8CC; }
 
     .project:hover {
       transform: translateY(-3px);
@@ -402,7 +444,7 @@
     .project-top {
       display: flex;
       justify-content: space-between;
-      gap: 20px;
+      gap: 16px;
       align-items: center;
     }
 
@@ -422,18 +464,16 @@
     }
 
     .project h3 {
-      font-size: clamp(1.5rem, 2.4vw, 2.05rem);
+      font-size: clamp(1.4rem, 2.2vw, 1.9rem);
       font-weight: 500;
-      line-height: 1.15;
+      line-height: 1.16;
       letter-spacing: -0.02em;
       color: var(--ink);
-      max-width: 440px;
-      margin: 56px 0 12px;
+      margin: 44px 0 10px;
     }
 
     .project p {
       color: var(--body);
-      max-width: 480px;
       margin: 0;
       font-size: 14.5px;
       line-height: 1.5;
@@ -443,7 +483,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-top: 28px;
+      gap: 12px;
+      margin-top: 26px;
       padding-top: 16px;
       border-top: 1px solid var(--line);
       font-size: 12.5px;
@@ -460,12 +501,13 @@
       padding: 8px 13px;
       border-radius: 999px;
       box-shadow: 0 1px 2px rgba(27, 24, 21, 0.12);
+      white-space: nowrap;
     }
 
     .work-note {
       font-size: 13px;
       color: var(--body);
-      margin-top: 22px;
+      margin-top: 20px;
     }
 
     /* Experience */
@@ -478,8 +520,8 @@
 
     .role {
       display: grid;
-      grid-template-columns: 0.7fr 1.3fr;
-      gap: 70px;
+      grid-template-columns: 0.65fr 1.35fr;
+      gap: 60px;
       padding: 28px 0;
       border-bottom: 1px solid var(--line);
     }
@@ -510,6 +552,18 @@
       font-size: 14.5px;
     }
 
+    .role-list {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      color: var(--body);
+      font-size: 14.5px;
+      line-height: 1.55;
+      max-width: 700px;
+    }
+
+    .role-list li + li { margin-top: 6px; }
+    .role-list strong { color: var(--ink); font-weight: 500; }
+
     /* Impact */
     .impact {
       background: var(--stone);
@@ -518,56 +572,58 @@
 
     .impact-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 34px;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 24px;
     }
 
     .impact-item {
       border-top: 2px solid var(--oxblood);
-      padding-top: 18px;
+      padding-top: 16px;
     }
 
     .impact-item strong {
       display: block;
-      font-size: 28px;
+      font-size: clamp(20px, 2vw, 26px);
       font-weight: 500;
       letter-spacing: -0.02em;
       color: var(--ink);
-      margin-bottom: 8px;
+      margin-bottom: 6px;
+      line-height: 1.15;
     }
 
     .impact-item p {
-      font-size: 14px;
+      font-size: 13.5px;
       color: #3A342E;
       margin: 0;
+      line-height: 1.45;
     }
 
-    /* Contact / Sign-off */
+    /* Contact */
     .contact {
       background: var(--paper);
-      padding: 96px 0;
+      padding: 92px 0;
       border-top: 1px solid var(--line);
     }
 
     .contact h2 {
-      font-size: clamp(2.1rem, 4vw, 3.4rem);
+      font-size: clamp(2rem, 3.8vw, 3.2rem);
       font-weight: 500;
       line-height: 1.1;
       letter-spacing: -0.026em;
       max-width: 720px;
-      margin: 14px 0 18px;
+      margin: 14px 0 16px;
       color: var(--ink);
     }
 
     .contact p {
       color: var(--body);
-      max-width: 540px;
+      max-width: 560px;
       margin: 0;
       font-size: 16px;
     }
 
     .signature {
-      margin-top: 34px;
+      margin-top: 32px;
       margin-left: -4px;
       height: 0.9em;
       font-family: var(--sig);
@@ -579,17 +635,36 @@
     }
 
     .contact-name {
-      margin-top: 24px;
+      margin-top: 22px;
       font-size: 14px;
       line-height: 1.5;
       color: var(--ink);
     }
 
+    .contact-direct {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+
+    .contact-direct a {
+      border-bottom: 1px solid rgba(138, 11, 18, 0.45);
+      padding-bottom: 2px;
+    }
+
+    .contact-direct a:hover {
+      color: var(--oxblood);
+      border-bottom-color: var(--oxblood);
+    }
+
     .contact-links {
       display: flex;
-      gap: 14px;
+      gap: 12px;
       flex-wrap: wrap;
-      margin-top: 28px;
+      margin-top: 26px;
     }
 
     footer {
@@ -661,7 +736,7 @@
 
     .modal-title {
       margin: 14px 0 6px;
-      font-size: 26px;
+      font-size: 25px;
       font-weight: 500;
       letter-spacing: -0.02em;
       line-height: 1.15;
@@ -669,20 +744,20 @@
     }
 
     .modal-org {
-      margin: 0 0 18px;
+      margin: 0 0 16px;
       font-size: 13.5px;
       color: var(--body);
     }
 
     .modal-desc {
-      margin: 0 0 18px;
+      margin: 0 0 16px;
       font-size: 15px;
       line-height: 1.55;
       color: var(--ink);
     }
 
     .modal-list {
-      margin: 0 0 24px;
+      margin: 0 0 22px;
       padding-left: 18px;
       color: var(--body);
       font-size: 14px;
@@ -691,16 +766,27 @@
 
     .modal-list li + li { margin-top: 6px; }
 
+    .modal-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
     /* Initial hidden states only when motion gate passes */
     html.anim [data-reveal] { opacity: 0; }
     html.anim .mask-inner { transform: translateY(105%); }
     html.anim .signature { clip-path: inset(0 100% 0 0); }
 
+    @media (max-width: 1024px) {
+      .impact-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
     @media (max-width: 820px) {
-      .hero { padding: 64px 0; }
-      .hero-grid { grid-template-columns: 1fr; gap: 40px; }
-      .portrait { margin: 0; max-width: 300px; }
-      .intro-grid { grid-template-columns: 1fr; gap: 24px; }
+      .hero { padding: 48px 0 0; }
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+      .hero-text { padding-bottom: 12px; }
+      .portrait { margin: 0 auto; max-width: 320px; }
+      .intro-grid, .skills-grid { grid-template-columns: 1fr; gap: 28px; }
       .expertise-grid { grid-template-columns: 1fr; }
       .expertise-card {
         border-right: 0;
@@ -710,9 +796,8 @@
       }
       .expertise-card h3 { margin: 14px 0 8px; }
       .section-head { display: block; }
-      .section-head p { margin-top: 16px; }
+      .section-head p { margin-top: 14px; }
       .role { grid-template-columns: 1fr; gap: 10px; }
-      .impact-grid { grid-template-columns: 1fr; }
       .projects { grid-template-columns: 1fr; }
       .navlinks {
         display: none;
@@ -733,12 +818,13 @@
       .footer-inner { flex-direction: column; }
     }
 
-    @media (max-width: 480px) {
+    @media (max-width: 520px) {
       .wrap { width: min(var(--max), calc(100% - 34px)); }
+      .impact-grid { grid-template-columns: 1fr; }
       .actions { flex-direction: column; align-items: stretch; }
       .btn { width: 100%; }
-      section { padding: 64px 0; }
-      .project { padding: 24px; min-height: 300px; }
+      section { padding: 60px 0; }
+      .project { padding: 22px; min-height: 280px; }
     }
   </style>
 </head>
@@ -749,7 +835,7 @@
       <button class="menu" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleMenu()">☰</button>
       <nav class="navlinks" id="navlinks">
         <a href="#about">About</a>
-        <a href="#expertise">Expertise</a>
+        <a href="#skills">Skills</a>
         <a href="#work">Selected work</a>
         <a href="#experience">Experience</a>
         <a class="nav-cta" href="#contact">Let's connect ↗</a>
@@ -760,20 +846,20 @@
   <main id="top">
     <section class="hero">
       <div class="wrap hero-grid">
-        <div>
-          <div class="eyebrow" data-reveal="load" data-delay="0">Communications · Development · Programme Management</div>
-          <h1 aria-label="Turning ideas into meaningful impact.">
-            <span class="mask-line" aria-hidden="true"><span class="mask-inner" data-mask="1">Turning ideas into</span></span>
-            <span class="mask-line" aria-hidden="true"><span class="mask-inner" data-mask="2"><em>meaningful impact.</em></span></span>
+        <div class="hero-text">
+          <div class="eyebrow" data-reveal="load" data-delay="0">Communications · Development · Program Management</div>
+          <h1 aria-label="Digital campaigns, donor communications, and program delivery for youth and development organizations.">
+            <span class="mask-line" aria-hidden="true"><span class="mask-inner" data-mask="1">Digital campaigns, donor communications,</span></span>
+            <span class="mask-line" aria-hidden="true"><span class="mask-inner" data-mask="2">and <em>program delivery for youth and development organizations.</em></span></span>
           </h1>
-          <p class="hero-copy" data-reveal="load" data-delay="360">I'm Oluseyi Ogundipe. I work at the intersection of strategic communications, development initiatives and programme delivery, helping organisations turn ideas into action and communicate the value of their work.</p>
+          <p class="hero-copy" data-reveal="load" data-delay="360">I'm Oluseyi Ogundipe. I lead digital campaigns and social media content for NGYouthSDGs, manage the organization's digital identity, write proposals and donor reports, and manage project budgets for youth and disability-focused organizations.</p>
           <div class="actions" data-reveal="load" data-delay="480">
             <a class="btn primary" href="#work">Explore my work ↗</a>
-            <a class="btn secondary" href="#contact">Get in touch</a>
+            <a class="btn secondary" href="Oluseyi_Ogundipe_CV.pdf" download>Download CV ↓</a>
           </div>
         </div>
         <div class="portrait" data-reveal="load" data-delay="420">
-          <img src="portrait.jpg" alt="Portrait of Oluseyi Ogundipe" />
+          <img src="portrait-cutout.png" alt="Portrait of Oluseyi Ogundipe, communications and program management professional" />
         </div>
       </div>
     </section>
@@ -782,11 +868,11 @@
       <div class="wrap intro-grid">
         <div>
           <div class="eyebrow" data-reveal="view" data-delay="0">A little about my work</div>
-          <div class="intro-aside" data-reveal="view" data-delay="80">Good ideas need clear communication and thoughtful execution.</div>
+          <div class="intro-aside" data-reveal="view" data-delay="80">Clear communication and steady execution across remote teams.</div>
         </div>
         <div class="intro-copy" data-reveal="view" data-delay="140">
-          <p>I bring together communication, programme coordination and development work to help teams move from plans to delivery. My experience spans youth development, civic participation, policy advocacy, digital campaigns and inclusive programming.</p>
-          <p>At <strong>NGYouthSDGs</strong>, I contribute to communications and programme activities that make complex development issues easier to understand, bring young people into policy conversations and showcase the work being done. I also support initiatives through proposal development, reporting, stakeholder engagement and project coordination.</p>
+          <p>I bring together digital campaigns, donor-facing content, grant writing, and program coordination for youth and disability-focused organizations. From ambassador recruitment through reporting, I manage the message and the mechanics that keep initiatives moving.</p>
+          <p>At <strong>NGYouthSDGs</strong>, I lead digital campaigns and social media content and manage the organization's digital identity across digital platforms and campaign materials. I also write grant proposals and concept notes, prepare donor and partner reports, conduct partner and donor research, and manage project budgets independently.</p>
         </div>
       </div>
     </section>
@@ -798,27 +884,72 @@
             <div class="eyebrow">What I bring</div>
             <h2>Three connected areas<br>of practice.</h2>
           </div>
-          <p>My work sits across the message, the mission and the mechanics of delivery. Each area strengthens the others.</p>
+          <p>My work sits across the message, the mission, and the mechanics of delivery. Each area strengthens the others.</p>
         </div>
         <div class="expertise-grid">
           <article class="expertise-card" data-reveal="view" data-delay="0">
             <div class="number">01 / COMMUNICATIONS</div>
-            <h3>Make the work matter.</h3>
-            <p>Strategic communications, storytelling, content development, digital campaigns, advocacy materials, publications and reporting that help people understand and connect with an organisation's work.</p>
-            <span class="tagline">Strategy · Content · Storytelling</span>
+            <h3>Lead campaigns that reach.</h3>
+            <p>Digital campaign management, social media strategy, strategic communications, visual design, brand identity, advocacy materials, and public engagement across platforms.</p>
+            <span class="tagline">Campaigns · Social Media · Identity</span>
           </article>
           <article class="expertise-card" data-reveal="view" data-delay="110">
             <div class="number">02 / DEVELOPMENT</div>
-            <h3>Build support for good work.</h3>
-            <p>Proposal and concept note development, partner and donor communications, research, resource mobilisation support and the documentation that helps development initiatives grow.</p>
-            <span class="tagline">Proposals · Partnerships · Research</span>
+            <h3>Build donor confidence.</h3>
+            <p>Grant proposals, concept notes, funding applications, donor and partner research, and outcome reporting that strengthen partnerships and program sustainability.</p>
+            <span class="tagline">Proposals · Donor Research · Reporting</span>
           </article>
           <article class="expertise-card" data-reveal="view" data-delay="220">
-            <div class="number">03 / PROGRAMME MANAGEMENT</div>
-            <h3>Move ideas into action.</h3>
-            <p>Programme planning, project coordination, implementation support, budget and resource management, stakeholder engagement and progress reporting.</p>
-            <span class="tagline">Planning · Delivery · Coordination</span>
+            <div class="number">03 / PROGRAM MANAGEMENT</div>
+            <h3>Move plans into action.</h3>
+            <p>Program planning, cross-team coordination, ambassador management, independent budget management, event and training coordination, and remote delivery.</p>
+            <span class="tagline">Planning · Budgets · Coordination</span>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="wrap">
+        <div class="section-head" data-reveal="view" data-delay="0">
+          <div>
+            <div class="eyebrow">Skills &amp; tools</div>
+            <h2>Core competencies<br>and daily stack.</h2>
+          </div>
+          <p>Practical skills and tools built across remote communications, development, and program delivery roles.</p>
+        </div>
+        <div class="skills-grid" data-reveal="view" data-delay="100">
+          <div class="skills-group">
+            <h3>Core competencies</h3>
+            <div class="chip-list">
+              <span class="chip">Digital Campaign Management</span>
+              <span class="chip">Social Media Strategy</span>
+              <span class="chip">Strategic Communications</span>
+              <span class="chip">Visual Design &amp; Brand Identity</span>
+              <span class="chip">Grant &amp; Proposal Writing</span>
+              <span class="chip">Donor Research &amp; Reporting</span>
+              <span class="chip">Budget Management</span>
+              <span class="chip">Partnership Development</span>
+              <span class="chip">Event &amp; Training Coordination</span>
+              <span class="chip">Advocacy &amp; Public Engagement</span>
+            </div>
+          </div>
+          <div class="skills-group">
+            <h3>Tools</h3>
+            <div class="chip-list">
+              <span class="chip">Trello</span>
+              <span class="chip">ClickUp</span>
+              <span class="chip">Notion</span>
+              <span class="chip">Miro</span>
+              <span class="chip">Microsoft Office</span>
+              <span class="chip">Excel</span>
+              <span class="chip">Google Workspace</span>
+              <span class="chip">Figma</span>
+              <span class="chip">Canva</span>
+              <span class="chip">Adobe Creative Suite</span>
+              <span class="chip">AI-assisted research &amp; productivity tools</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -827,70 +958,103 @@
       <div class="wrap">
         <div class="section-head" data-reveal="view" data-delay="0">
           <div>
-            <div class="eyebrow">Selected work</div>
-            <h2>Ideas, people<br>and progress.</h2>
+            <div class="eyebrow">Selected work &amp; campaigns</div>
+            <h2>Ideas, people,<br>and progress.</h2>
           </div>
-          <p>A selection of initiatives I've contributed to across youth development, policy engagement, communications and programme delivery.</p>
+          <p>A selection of campaigns and programs I've led, designed, and delivered across youth development, policy engagement, clean energy, and public education.</p>
         </div>
         <div class="projects">
-          <article class="project" data-project="0" tabindex="0" role="button" aria-label="Read details about Youth Voice Naija" data-reveal="view" data-delay="0">
+          <article class="project" data-project="0" tabindex="0" role="button" aria-label="View details for Youth Voice Naija" data-reveal="view" data-delay="0">
             <div class="project-top">
               <span class="project-type">Policy engagement · Research</span>
               <span class="project-index">01</span>
             </div>
             <div>
               <h3>Youth Voice Naija</h3>
-              <p>Supporting youth-centred policy engagement and research that helps bring young Nigerians' experiences and perspectives into development conversations.</p>
+              <p>Translated policy and development research into reports, educational content, and campaign materials for public and partner audiences.</p>
             </div>
             <div class="project-foot">
               <span>NGYouthSDGs</span>
               <span class="project-pill">View details →</span>
             </div>
           </article>
-          <article class="project" data-project="1" tabindex="0" role="button" aria-label="Read details about Young Advocates for Leadership" data-reveal="view" data-delay="110">
+
+          <article class="project" data-project="1" tabindex="0" role="button" aria-label="View details for Youth Activators Lab" data-reveal="view" data-delay="80">
             <div class="project-top">
-              <span class="project-type">Youth development · Programme delivery</span>
+              <span class="project-type">Youth development · Program delivery</span>
               <span class="project-index">02</span>
             </div>
             <div>
-              <h3>Young Advocates for Leadership</h3>
-              <p>Contributing to programme coordination, learning activities and cohort processes, including screening more than 2,700 applications for the 2026 cohort.</p>
+              <h3>Youth Activators Lab</h3>
+              <p>Served as Project Assistant and Team Lead for the 2025 cohort and helped screen and review over 2,700 applications for the 2026 cohort.</p>
             </div>
             <div class="project-foot">
               <span>NGYouthSDGs</span>
               <span class="project-pill">View details →</span>
             </div>
           </article>
-          <article class="project" data-project="2" tabindex="0" role="button" aria-label="Read details about Solar Power Nigeria" data-reveal="view" data-delay="220">
+
+          <article class="project" data-project="2" tabindex="0" role="button" aria-label="View details for Solar Power Nigeria" data-reveal="view" data-delay="160">
             <div class="project-top">
               <span class="project-type">Digital campaign · Clean energy</span>
               <span class="project-index">03</span>
             </div>
             <div>
               <h3>Solar Power Nigeria</h3>
-              <p>Communications support for a digital campaign making solar energy and energy access more visible and relevant to young Nigerians.</p>
+              <p>Led an 8-week digital campaign for NGYouthSDGs in partnership with GIFSEP, recruiting and coordinating 20 ambassadors and reaching 500,000+ people.</p>
             </div>
             <div class="project-foot">
-              <span>NGYouthSDGs · GIFSEP</span>
+              <span>NGYouthSDGs, in partnership with GIFSEP</span>
               <span class="project-pill">View details →</span>
             </div>
           </article>
-          <article class="project" data-project="3" tabindex="0" role="button" aria-label="Read details about YieldUp Development Initiative" data-reveal="view" data-delay="330">
+
+          <article class="project" data-project="3" tabindex="0" role="button" aria-label="View details for YieldUp Development Initiative" data-reveal="view" data-delay="240">
             <div class="project-top">
-              <span class="project-type">Programme management · Inclusion</span>
+              <span class="project-type">Program management · Inclusion · 2019 – 2024</span>
               <span class="project-index">04</span>
             </div>
             <div>
               <h3>YieldUp Development Initiative</h3>
-              <p>Programme leadership and coordination across youth-focused and disability-inclusive initiatives, including planning, partnerships and implementation.</p>
+              <p>Led program planning and implementation for youth development initiatives serving 2,000+ young people and persons with disabilities, and helped deliver the OJay Ajaifia Foundation Short Story Challenge.</p>
             </div>
             <div class="project-foot">
-              <span>YieldUp Development Initiative</span>
+              <span>YieldUp Development Initiative · 2019 – 2024</span>
+              <span class="project-pill">View details →</span>
+            </div>
+          </article>
+
+          <article class="project" data-project="4" tabindex="0" role="button" aria-label="View details for International Youth Day Digital Campaign 2026" data-reveal="view" data-delay="320">
+            <div class="project-top">
+              <span class="project-type">Digital campaign · Advocacy</span>
+              <span class="project-index">05</span>
+            </div>
+            <div>
+              <h3>International Youth Day Digital Campaign 2026</h3>
+              <p>Led the campaign, interviewing young people about their lived realities and reaching 5,000+ people.</p>
+            </div>
+            <div class="project-foot">
+              <span>NGYouthSDGs</span>
+              <span class="project-pill">View details →</span>
+            </div>
+          </article>
+
+          <article class="project" data-project="5" tabindex="0" role="button" aria-label="View details for Clean Nigeria Campaign" data-reveal="view" data-delay="400">
+            <div class="project-top">
+              <span class="project-type">Education campaign · Design &amp; media</span>
+              <span class="project-index">06</span>
+            </div>
+            <div>
+              <h3>Clean Nigeria Campaign</h3>
+              <p>Led the design and media for an education campaign on the health risks of open defecation and how people can report open defecation sites.</p>
+            </div>
+            <div class="project-foot">
+              <span>NGYouthSDGs, in partnership with UNICEF</span>
               <span class="project-pill">View details →</span>
             </div>
           </article>
         </div>
-        <p class="work-note">Click any project card above to see what I did on the initiative.</p>
+        <p class="work-note">Click any card to read full details and view the campaign link where available.</p>
       </div>
     </section>
 
@@ -901,39 +1065,56 @@
             <div class="eyebrow">Experience</div>
             <h2>Where I've<br>done the work.</h2>
           </div>
-          <p>My experience combines communications and design with programme delivery and development practice.</p>
+          <p>Professional roles across communications, visual identity, program delivery, and product design.</p>
         </div>
         <div class="timeline">
           <article class="role" data-reveal="view" data-delay="0">
             <div class="role-meta">June 2024 – Present<br>Remote</div>
             <div>
-              <h3>Information Designer</h3>
+              <h3>Information Designer, Communications and Program Support</h3>
               <div class="org">NGYouthSDGs</div>
-              <p>Contribute to strategic communications, digital content, campaign materials, reports and publications, while supporting programme activities, policy engagement, stakeholder communications and organisational reporting.</p>
+              <ul class="role-list">
+                <li><strong>Manage the organization's digital identity</strong>, including design across digital platforms and campaign materials, for over two years.</li>
+                <li>Lead digital campaigns and social media content for youth programs and advocacy, including Solar Power Nigeria, International Youth Day 2026, and Clean Nigeria campaigns.</li>
+                <li>Write grant proposals, concept notes, and funding applications independently; prepare donor and partner reports and conduct partner and donor research.</li>
+                <li>Manage project budgets independently and coordinate resources to keep implementation on track.</li>
+                <li>Served as Project Assistant and Team Lead for the 2025 Youth Activators Lab (YAL) cohort and helped screen and review over 2,700 applications for the 2026 cohort.</li>
+              </ul>
             </div>
           </article>
+
           <article class="role" data-reveal="view" data-delay="80">
-            <div class="role-meta">Programme leadership</div>
+            <div class="role-meta">2019 – 2024</div>
             <div>
-              <h3>Programme Lead / Manager</h3>
+              <h3>Program Lead / Program Manager</h3>
               <div class="org">YieldUp Development Initiative</div>
-              <p>Support programme planning and implementation, coordination, resource management, proposal development and stakeholder engagement for youth-focused and disability-inclusive initiatives.</p>
+              <ul class="role-list">
+                <li>Lead program planning and implementation for youth development initiatives serving 2,000+ young people and persons with disabilities.</li>
+                <li>Write proposals, concept notes, and funding documents; manage budgets independently and prepare progress and outcome reports for stakeholders and funders.</li>
+                <li>Coordinate project teams, delegate responsibilities, and monitor implementation timelines.</li>
+                <li>Helped deliver the OJay Ajaifia Foundation Short Story Challenge, which received 30 applications and recognized emerging writers.</li>
+              </ul>
             </div>
           </article>
+
           <article class="role" data-reveal="view" data-delay="160">
-            <div class="role-meta">Product and digital design</div>
+            <div class="role-meta">2024</div>
             <div>
               <h3>Design Lead / UI Designer</h3>
-              <div class="org">DoktoAI</div>
-              <p>Contribute to product design and user interface development, translating product needs into clear and usable digital experiences.</p>
+              <div class="org">DOKTOAI</div>
+              <ul class="role-list">
+                <li>Led design for a digital health app, translating product requirements into accessible user experiences with cross-functional teams.</li>
+                <li>Built and launched the app and acquired early users before the product was pushed out of the market by a larger competitor.</li>
+              </ul>
             </div>
           </article>
+
           <article class="role" data-reveal="view" data-delay="240">
-            <div class="role-meta">Entrepreneurship</div>
+            <div class="role-meta">2021 – 2023</div>
             <div>
-              <h3>Co-founder / Product Designer</h3>
-              <div class="org">PetPadi</div>
-              <p>Contribute to product direction and design for a digital platform focused on pet care.</p>
+              <h3>Volunteer</h3>
+              <div class="org">AIESEC</div>
+              <p>Led the national conference, managing partnerships, budget, event planning, and logistics with a team.</p>
             </div>
           </article>
         </div>
@@ -945,22 +1126,30 @@
         <div class="section-head" data-reveal="view" data-delay="0">
           <div>
             <div class="eyebrow">Selected contributions</div>
-            <h2>Work with people<br>at its centre.</h2>
+            <h2>Work with people<br>at its center.</h2>
           </div>
-          <p>A few concrete examples of the scale and range of work I've supported.</p>
+          <p>Concrete examples of reach, scale, and focus across campaigns and programs.</p>
         </div>
         <div class="impact-grid">
           <div class="impact-item" data-reveal="view" data-delay="0">
+            <strong>500,000+</strong>
+            <p>Reach for the Solar Power Nigeria digital campaign (20 ambassadors, 8 weeks).</p>
+          </div>
+          <div class="impact-item" data-reveal="view" data-delay="80">
+            <strong>5,000+</strong>
+            <p>Reach for the International Youth Day Digital Campaign 2026.</p>
+          </div>
+          <div class="impact-item" data-reveal="view" data-delay="160">
             <strong>2,700+</strong>
-            <p>Applications screened as part of the 2026 Young Advocates for Leadership cohort process.</p>
+            <p>Applications screened and reviewed for the 2026 Youth Activators Lab cohort.</p>
           </div>
-          <div class="impact-item" data-reveal="view" data-delay="110">
+          <div class="impact-item" data-reveal="view" data-delay="240">
             <strong>30</strong>
-            <p>Applications received for the OJay Ajaifia Foundation Short Story Challenge coordinated through YieldUp.</p>
+            <p>Applications received for the OJay Ajaifia Foundation Short Story Challenge.</p>
           </div>
-          <div class="impact-item" data-reveal="view" data-delay="220">
-            <strong>Multi-disciplinary</strong>
-            <p>Experience across communications, youth development, policy engagement, digital product design and programme delivery.</p>
+          <div class="impact-item" data-reveal="view" data-delay="320">
+            <strong>Communications, development, and programs</strong>
+            <p>Digital campaigns, donor communications, grant writing, and remote program delivery.</p>
           </div>
         </div>
       </div>
@@ -969,15 +1158,21 @@
     <section class="contact" id="contact">
       <div class="wrap">
         <div class="eyebrow" data-reveal="view" data-delay="0">Start a conversation</div>
-        <h2 data-reveal="view" data-delay="60">Have a project, an idea or an opportunity in mind?</h2>
-        <p data-reveal="view" data-delay="120">I'm interested in work that brings together thoughtful communication, inclusive development and purposeful programme delivery.</p>
+        <h2 data-reveal="view" data-delay="60">Have a project, an idea, or an opportunity in mind?</h2>
+        <p data-reveal="view" data-delay="120">Available remotely with a 1-month notice period. I'm interested in work that brings together thoughtful communication, inclusive development, and purposeful program delivery.</p>
         <div class="signature" aria-hidden="true" data-signature>Oluseyi</div>
-        <div class="contact-name" data-reveal="view" data-delay="260">
+        <div class="contact-name" data-reveal="view" data-delay="240">
           Oluseyi Ogundipe<br>
-          Communications, Development &amp; Programme Management
+          Communications, Development &amp; Program Management
+        </div>
+        <div class="contact-direct" data-reveal="view" data-delay="300">
+          <a href="mailto:oluseyi.ogundipe01@gmail.com">oluseyi.ogundipe01@gmail.com</a>
+          <a href="https://wa.me/2348113177445" target="_blank" rel="noopener">WhatsApp: +2348113177445</a>
+          <a href="https://bit.ly/Oluseyi-Porfolio" target="_blank" rel="noopener">Portfolio: bit.ly/Oluseyi-Porfolio ↗</a>
         </div>
         <div class="contact-links" data-reveal="view" data-delay="360">
           <a class="btn primary" href="https://www.linkedin.com/in/dokitoor-oluseyi/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+          <a class="btn secondary" href="Oluseyi_Ogundipe_CV.pdf" download>Download CV ↓</a>
           <a class="btn secondary" href="#top">Back to top ↑</a>
         </div>
       </div>
@@ -987,7 +1182,7 @@
   <footer>
     <div class="wrap footer-inner">
       <span class="footer-brand">OO. / Oluseyi Ogundipe</span>
-      <span>Communications · Development · Programme Management</span>
+      <span>Communications · Development · Program Management</span>
       <span>© <span id="year"></span> Oluseyi Ogundipe</span>
     </div>
   </footer>
@@ -995,14 +1190,17 @@
   <dialog class="project-modal" id="projectModal" aria-labelledby="modalTitle">
     <div class="modal-inner">
       <div class="modal-top">
-        <span class="modal-meta" id="modalMeta">01 · Policy engagement</span>
+        <span class="modal-meta" id="modalMeta"></span>
         <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">&times;</button>
       </div>
-      <h2 class="modal-title" id="modalTitle">Project title</h2>
-      <p class="modal-org" id="modalOrg">Organisation</p>
-      <p class="modal-desc" id="modalDesc">Project summary</p>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <p class="modal-org" id="modalOrg"></p>
+      <p class="modal-desc" id="modalDesc"></p>
       <ul class="modal-list" id="modalList"></ul>
-      <button type="button" class="btn primary" id="modalDone">Back to portfolio</button>
+      <div class="modal-actions">
+        <a class="btn primary" id="modalLink" href="#" target="_blank" rel="noopener" style="display:none;">View campaign ↗</a>
+        <button type="button" class="btn secondary" id="modalDone">Back to portfolio</button>
+      </div>
     </div>
   </dialog>
 
@@ -1023,7 +1221,7 @@
 
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    /* Text & scroll reveal animations (from the Noor template) */
+    /* Text & scroll reveal animations */
     const html = document.documentElement;
     try {
       if (html.classList.contains('anim')) {
@@ -1091,52 +1289,72 @@
       html.classList.remove('anim');
     }
 
-    /* Clickable project case-study modal */
+    /* Clickable project & campaign modal */
     (function initProjectModal() {
       const projects = [
         {
-          meta: '01 · Policy engagement & Research',
+          meta: '01 · Policy engagement · Research',
           title: 'Youth Voice Naija',
           org: 'NGYouthSDGs',
-          desc: 'Supporting youth-centred policy engagement and research that helps bring young Nigerians’ experiences and perspectives into development conversations.',
+          desc: 'Translated policy and development research into reports, educational content, and campaign materials for public and partner audiences.',
           items: [
-            'Translated policy and research insights into clear, accessible communication materials.',
-            'Supported youth engagement activities connecting lived experiences to policy discussions.',
-            'Helped document findings and coordinate stakeholder-facing outputs.'
+            'Produced accessible materials to connect youth experiences with policy conversations.',
+            'Prepared partner-facing reports and educational communications.'
           ]
         },
         {
-          meta: '02 · Youth development & Programme delivery',
-          title: 'Young Advocates for Leadership',
+          meta: '02 · Youth development · Program delivery',
+          title: 'Youth Activators Lab',
           org: 'NGYouthSDGs',
-          desc: 'Contributing to programme coordination, learning activities and cohort processes for young leaders across Nigeria.',
+          desc: 'Served as Project Assistant and Team Lead for the 2025 cohort and helped screen and review over 2,700 applications for the 2026 cohort.',
           items: [
-            'Screened more than 2,700 applications as part of the 2026 cohort selection process.',
-            'Supported learning session coordination and participant communications.',
-            'Tracked progress and contributed to programme reporting.'
+            'Coordinated implementation across teams for the 2025 Youth Activators Lab (YAL) project.',
+            'Helped screen and review over 2,700 applications for the 2026 YAL cohort.'
           ]
         },
         {
-          meta: '03 · Digital campaign & Clean energy',
+          meta: '03 · Digital campaign · Clean energy',
           title: 'Solar Power Nigeria',
-          org: 'NGYouthSDGs · GIFSEP',
-          desc: 'Communications support for a digital campaign making solar energy and energy access more visible and relevant to young Nigerians.',
+          org: 'NGYouthSDGs, in partnership with GIFSEP',
+          desc: 'Digital campaign I led for NGYouthSDGs, in partnership with GIFSEP. The campaign recruited and coordinated 20 ambassadors and ran for 8 weeks, reaching 500,000+ people.',
           items: [
-            'Created campaign visuals and digital storytelling tailored for youth audiences.',
-            'Simplified technical clean-energy concepts into shareable public content.',
-            'Supported coordination between campaign partners.'
+            'Recruited and coordinated 20 ambassadors across the 8-week campaign.',
+            'Reached 500,000+ people with clean energy digital content.'
+          ],
+          link: 'https://www.instagram.com/p/DdT4Ndos3rU/'
+        },
+        {
+          meta: '04 · Program management · Inclusion',
+          title: 'YieldUp Development Initiative',
+          org: 'Program Lead / Program Manager · 2019 – 2024',
+          desc: 'Led program planning and implementation for youth development initiatives serving 2,000+ young people and persons with disabilities.',
+          items: [
+            'Wrote proposals, concept notes, and funding documents and managed budgets independently.',
+            'Coordinated project teams, delegated responsibilities, and monitored implementation timelines.',
+            'Helped deliver the OJay Ajaifia Foundation Short Story Challenge, which received 30 applications and recognized emerging writers.'
           ]
         },
         {
-          meta: '04 · Programme management & Inclusion',
-          title: 'YieldUp Development Initiative',
-          org: 'Programme Lead / Manager',
-          desc: 'Programme leadership and coordination across youth-focused and disability-inclusive initiatives.',
+          meta: '05 · Digital campaign · Advocacy',
+          title: 'International Youth Day Digital Campaign 2026',
+          org: 'NGYouthSDGs',
+          desc: 'Led the campaign, interviewing young people about their lived realities. The campaign reached 5,000+ people.',
           items: [
-            'Led programme planning, resource management and implementation support.',
-            'Contributed to proposal development and partner/stakeholder engagement.',
-            'Maintained inclusive delivery practices across project activities.'
-          ]
+            'Conducted interviews highlighting young people’s lived realities.',
+            'Reached 5,000+ people across digital channels.'
+          ],
+          link: 'https://www.instagram.com/p/Db7wbdqMAjy/'
+        },
+        {
+          meta: '06 · Education campaign · Design & media',
+          title: 'Clean Nigeria Campaign',
+          org: 'NGYouthSDGs, in partnership with UNICEF',
+          desc: 'Led the design and media for an education campaign on the health risks of open defecation and how people can report open defecation sites.',
+          items: [
+            'Directed visual design and media assets for public education.',
+            'Communicated practical steps for reporting open defecation sites.'
+          ],
+          link: 'https://www.instagram.com/p/DN2fobr2MHh/'
         }
       ];
 
@@ -1147,6 +1365,7 @@
       const orgEl = document.getElementById('modalOrg');
       const descEl = document.getElementById('modalDesc');
       const listEl = document.getElementById('modalList');
+      const linkEl = document.getElementById('modalLink');
 
       const openProject = (idx) => {
         const p = projects[idx];
@@ -1156,6 +1375,12 @@
         orgEl.textContent = p.org;
         descEl.textContent = p.desc;
         listEl.innerHTML = p.items.map((item) => `<li>${item}</li>`).join('');
+        if (p.link) {
+          linkEl.href = p.link;
+          linkEl.style.display = 'inline-flex';
+        } else {
+          linkEl.style.display = 'none';
+        }
         if (typeof modal.showModal === 'function') modal.showModal();
       };
 
